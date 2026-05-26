@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.0.1/css/all.min.css"
+        integrity="sha512-2SwdPD6INVrV/lHTZbO2nodKhrnDdJK9/kg2XD1r9uGqPo1cUbujc+IYdlYdEErWNu69gVcYgdxlmVmzTWnetw=="
+        crossorigin="anonymous" referrerpolicy="no-referrer" />
+        <link rel="stylesheet" href="./src/styles.css">
+    <title>FORMS</title>
+</head>
+
+<body>
+
+    <main id="form-container">
+        <section id="form-header">
+            <h1 id="form-title">
+                Criar conta
+            </h1>
+            <button class="btn-default">
+                <i class="fa-notdog fa-solid fa-arrow-right-to-bracket"></i>
+            </button>
+        </section>
+
+        <form action="" id="form">
+            <section id="input-container">
+                <section class="input-box">
+                    <label 
+                    for="name" 
+                    class="form-label">
+                        Primeiro nome
+                    </label>
+                    <section id="input-field">
+                        <input 
+                        type="text" 
+                        name="name" 
+                        id="name" 
+                        class="form-control" 
+                        placeholder="Primeiro nome"
+                        >
+                        <i class="fa-regular fa-user"></i>
+                    </section>
+                </section>
+
+                <section class="input-box">
+                    <label 
+                    for="last-name" 
+                    class="form-label">
+                        Último nome
+                    </label>
+                    <section id="input-field">
+                        <input 
+                        type="text" 
+                        name="last-name" 
+                        id="last-name" 
+                        class="form-control" 
+                        placeholder="Sobrenome"
+                        >
+                        <i class="fa-regular fa-user"></i>
+                    </section>
+                </section>
+
+                <section class="input-box">
+                    <label 
+                    for="birthdate" 
+                    class="form-label">
+                        Nascimento
+                    </label>
+                    <section id="input-field">
+                        <input 
+                        type="date" 
+                        name="birthdate" 
+                        id="birthdate" 
+                        class="form-control" 
+                        >
+                    </section>
+                </section>
+
+                <section class="input-box">
+                    <label 
+                    for="email" 
+                    class="form-label">
+                        E-mail
+                    </label>
+                    <section id="input-field">
+                        <input 
+                        type="email" 
+                        name="email" 
+                        id="imail" 
+                        class="form-control"
+                        placeholder="exemplo@gmail.com"
+                        >
+                        <i class="fa-regular fa-envelope"></i>
+                    </section>
+                </section>
+
+                <section class="input-box">
+                    <label 
+                    for="password" 
+                    class="form-label">
+                        Senha
+                    </label>
+                    <section id="input-field">
+                        <input 
+                        type="password" 
+                        name="password"  
+                        id="password"  
+                        class="form-control" 
+                        placeholder="********"
+                        >
+                        <i class="fa-regular fa-eye-slash  password-icon"></i>
+                    </section>
+                </section>
+
+                <section class="input-box">
+                    <label 
+                    for="confirm-password" 
+                    class="form-label">
+                       Confirmar Senha
+                    </label>
+                    <section id="input-field">
+                        <input 
+                        type="password" 
+                        name="confirm-password" 
+                        id="confirm-password" 
+                        class="form-control" 
+                        placeholder="********"
+                        >
+                        <i class="fa-regular fa-eye-slash  password-icon"></i>
+                    </section>
+                </section>
+
+                <section class="radio-container">
+<label class="form-label"> 
+    Gênero 
+</label>
+
+<section id="gender-inputs">
+<section class="radio-box" >
+    <input 
+    type="radio" 
+    name="gender" 
+    id="female" 
+    class="form-control"
+    value="female" 
+    >
+    <label 
+    for="female" 
+    class="form-label" 
+    >
+    Feminino
+</label>
+</section>
+
+<section class="radio-box">
+    <input 
+    type="radio" 
+    name="gender" 
+    id="male" 
+    class="form-control" 
+    value="male"
+    >
+    <label 
+    for="male" 
+    class="form-label"
+    >
+        Masculino
+    </label>
+</section>
+
+<section class="radio-box">
+    <input 
+    type="radio" 
+    name="gender" 
+    id="other" 
+    class="form-control" 
+    value="other"
+    >
+    <label 
+    for="other" 
+    class="form-label"
+    >
+        Outro
+    </label>
+</section>
+</section>
+
+                </section>
+            </section>
+
+            <button type="submit" class="btn-default" >
+                <i class="fa-solid  fa-check"></i>
+                Criar conta
+            </button>
+        </form>
+    </main>
+
+<script src="/src/javascript/script.js"></script>
+</body>
+</html>
+
